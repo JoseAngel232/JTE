@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #fdf2f8 0%, #eef2ff 50%, #ecfdf5 100%);
+  color: #3b354d;
+  line-height: 1.6;
+  padding: 36px 16px;
+}
+
+.cv-hoja {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: #fffdfa;
+  border: 1px solid #f1e6f5;
+  border-radius: 18px;
+  padding: 36px 40px;
+  box-shadow: 0 10px 28px rgba(126, 108, 166, 0.12);
+}
+
+.cv-encabezado {
+  background-color: #f8effc;
+  border: 1px solid #ebd8f5;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.etiqueta-pastel {
+  display: inline-block;
+  background-color: #fce7f3;
+  color: #9d4edd;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.cv-encabezado h1 {
+  font-size: 28px;
+  color: #4a3b69;
+  margin-bottom: 4px;
+}
+
+.rol {
+  font-size: 16px;
+  font-weight: 600;
+  color: #7b61ff;
+  margin-bottom: 8px;
+}
+
+.datos-contacto {
+  font-size: 14px;
+  color: #655e78;
+}
+
+.bloque {
+  margin-bottom: 22px;
+}
+
+.bloque h2 {
+  font-size: 18px;
+  color: #5a467a;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px dashed #e9d8fd;
+}
+
+.bloque p {
+  font-size: 15px;
+  color: #474157;
+}
+
+.tarjeta-suave {
+  background-color: #f2f8ff;
+  border-left: 4px solid #a5c8ff;
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.tarjeta-suave strong {
+  color: #3c4f76;
+  font-size: 15px;
+}
+
+.tarjeta-suave p {
+  margin-top: 2px;
+  font-size: 14px;
+}
+
+.detalle {
+  color: #77829c;
+}
+
+.lista-limpia {
+  list-style: none;
+  padding-left: 0;
+}
+
+.lista-limpia li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #474157;
+}
+
+.lista-limpia li::before {
+  content: "●";
+  color: #f4a7c1;
+  position: absolute;
+  left: 0;
+  font-size: 12px;
+  top: 2px;
+}
+
+.dos-columnas {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+}
+
+.pildoras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pildoras span {
+  background-color: #e6f7f1;
+  color: #2f6f5e;
+  border: 1px solid #c5ebd9;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .cv-hoja {
+    padding: 24px 20px;
+  }
+
+  .dos-columnas {
+    grid-template-columns: 1fr;
+  }
+}

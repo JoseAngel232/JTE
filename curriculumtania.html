@@ -4,81 +4,70 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Currículum Vitae - Tania Marlene Islas Vázquez</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 750px;
-      margin: 30px auto;
-      padding: 0 20px;
-      line-height: 1.5;
-      color: #222;
-    }
-    header {
-      border-bottom: 2px solid #4a6fa5;
-      padding-bottom: 10px;
-      margin-bottom: 20px;
-    }
-    h1 {
-      margin: 0 0 5px 0;
-      color: #1f3a5f;
-    }
-    h2 {
-      color: #4a6fa5;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 4px;
-      margin-top: 22px;
-    }
-    ul {
-      padding-left: 20px;
-    }
-  </style>
+  <link rel="stylesheet" href="estilostania.css">
 </head>
 <body>
 
-  <header>
-    <h1>Tania Marlene Islas Vázquez</h1>
-    <p>Correo: tania.islas@ejemplo.com | Teléfono: (000) 000-0000 | Ubicación: Puebla, México</p>
-  </header>
+  <main class="cv-hoja">
+    <header class="cv-encabezado">
+      <p class="etiqueta-pastel">Currículum Vitae</p>
+      <h1>Tania Marlene Islas Vázquez</h1>
+      <p class="rol">Estudiante / Desarrolladora Web Junior</p>
+      <p class="datos-contacto">
+        tania.islas@ejemplo.com · (000) 000-0000 · Xicotepec de Juárez, Puebla
+      </p>
+    </header>
 
-  <section>
-    <h2>Perfil Profesional</h2>
-    <p>
-      Estudiante / profesional responsable, con interés en el desarrollo web y el trabajo en equipo.
-      Me adapto rápido, cuido los detalles y disfruto aprender nuevas herramientas.
-    </p>
-  </section>
+    <section class="bloque">
+      <h2>Perfil Profesional</h2>
+      <p>
+        Soy una persona responsable, organizada y con muchas ganas de aprender. Me gusta trabajar
+        en equipo, cuidar los detalles visuales y resolver problemas de forma práctica en proyectos web.
+      </p>
+    </section>
 
-  <section>
-    <h2>Educación</h2>
-    <ul>
-      <li><strong>Nombre de tu carrera o nivel académico</strong> — Nombre de la institución (Año inicio - Año fin)</li>
-    </ul>
-  </section>
+    <section class="bloque">
+      <h2>Educación</h2>
+      <div class="tarjeta-suave">
+        <strong>Nombre de tu carrera o nivel académico</strong>
+        <p>Nombre de tu escuela o universidad · <span class="detalle">Año inicio – Actualidad</span></p>
+      </div>
+    </section>
 
-  <section>
-    <h2>Experiencia / Proyectos</h2>
-    <ul>
-      <li><strong>Proyecto en equipo (JTE)</strong> — Desarrollo de página de currículum en HTML y control de versiones con Git/GitHub.</li>
-      <li><strong>Otro proyecto o experiencia</strong> — Breve descripción de tus actividades o logros.</li>
-    </ul>
-  </section>
+    <section class="bloque">
+      <h2>Experiencia y Proyectos</h2>
+      <ul class="lista-limpia">
+        <li>
+          <strong>Repositorio Colaborativo JTE</strong> — Maquetación de currículum en HTML y CSS pastel,
+          control de versiones con ramas y commits en Git y GitHub.
+        </li>
+        <li>
+          <strong>Proyectos Académicos</strong> — Diseño de páginas web sencillas y trabajo colaborativo con compañeros.
+        </li>
+      </ul>
+    </section>
 
-  <section>
-    <h2>Habilidades</h2>
-    <ul>
-      <li>HTML básico y estructura web</li>
-      <li>Uso de Git y GitHub (ramas, commits, push)</li>
-      <li>Trabajo en equipo y comunicación</li>
-    </ul>
-  </section>
+    <section class="bloque dos-columnas">
+      <div>
+        <h2>Habilidades</h2>
+        <div class="pildoras">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Git y GitHub</span>
+          <span>Trabajo en equipo</span>
+          <span>Organización</span>
+        </div>
+      </div>
 
-  <section>
-    <h2>Idiomas</h2>
-    <ul>
-      <li>Español (Nativo)</li>
-      <li>Inglés (Básico / Intermedio)</li>
-    </ul>
-  </section>
+      <div>
+        <h2>Idiomas</h2>
+        <ul class="lista-limpia">
+          <li><strong>Español:</strong> Nativo</li>
+          <li><strong>Inglés:</strong> Básico / Intermedio</li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
 </body>
 </html>
