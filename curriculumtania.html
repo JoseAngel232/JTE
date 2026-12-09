@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum Vitae - Tania Marlene Islas Vázquez</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fde8f3 0%, #e8efff 52%, #e4f8f0 100%);
+      color: #3a324d;
+      line-height: 1.6;
+      padding: 36px 16px;
+    }
+
+    .cv-hoja {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: #fffdfd;
+      border: 2px solid #f0dff7;
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: 0 14px 32px rgba(120, 96, 168, 0.14);
+    }
+
+    .cv-encabezado {
+      background: linear-gradient(120deg, #fae8f5 0%, #ede7ff 100%);
+      border: 1px solid #e3d4f7;
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 24px;
+    }
+
+    .etiqueta-pastel {
+      display: inline-block;
+      background-color: #ffd6eb;
+      color: #8e3b82;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .cv-encabezado h1 {
+      font-size: 30px;
+      color: #463469;
+      margin-bottom: 4px;
+    }
+
+    .rol {
+      font-size: 16px;
+      font-weight: 600;
+      color: #6d5dfc;
+      margin-bottom: 8px;
+    }
+
+    .datos-contacto {
+      font-size: 14px;
+      color: #5b5370;
+    }
+
+    .bloque {
+      margin-bottom: 22px;
+      background-color: #fcfaff;
+      border: 1px solid #f2eaf9;
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+
+    .bloque h2 {
+      font-size: 18px;
+      color: #553f7a;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px dashed #e6d4fa;
+    }
+
+    .bloque p {
+      font-size: 15px;
+      color: #463f57;
+    }
+
+    .tarjeta-suave {
+      background-color: #eaf4ff;
+      border-left: 5px solid #8ec5fc;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .tarjeta-suave strong {
+      color: #2f486d;
+      font-size: 15.5px;
+      display: block;
+    }
+
+    .tarjeta-suave p {
+      margin-top: 4px;
+      font-size: 14px;
+      color: #465873;
+    }
+
+    .detalle {
+      color: #6c7c96;
+      font-weight: 600;
+    }
+
+    .lista-limpia {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .lista-limpia li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 10px;
+      font-size: 15px;
+      color: #463f57;
+    }
+
+    .lista-limpia li:last-child {
+      margin-bottom: 0;
+    }
+
+    .lista-limpia li::before {
+      content: "✦";
+      color: #ec7ab3;
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 14px;
+    }
+
+    .dos-columnas {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 24px;
+      background: transparent;
+      border: none;
+      padding: 0;
+    }
+
+    .columna-pastel {
+      background-color: #fcfaff;
+      border: 1px solid #f2eaf9;
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+
+    .columna-pastel h2 {
+      font-size: 18px;
+      color: #553f7a;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px dashed #e6d4fa;
+    }
+
+    .pildoras {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pildoras span {
+      background-color: #dff7ee;
+      color: #266654;
+      border: 1px solid #b8e8d6;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    @media (max-width: 660px) {
+      .cv-hoja {
+        padding: 24px 18px;
+      }
+
+      .dos-columnas {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="cv-hoja">
+    <header class="cv-encabezado">
+      <span class="etiqueta-pastel">Currículum Vitae</span>
+      <h1>Tania Marlene Islas Vázquez</h1>
+      <p class="rol">Estudiante / Desarrolladora Web Junior</p>
+      <p class="datos-contacto">
+        tania.islas@ejemplo.com · (000) 000-0000 · Xicotepec de Juárez, Puebla
+      </p>
+    </header>
+
+    <section class="bloque">
+      <h2>Perfil Profesional</h2>
+      <p>
+        Soy una persona responsable, organizada y con muchas ganas de aprender. Me gusta trabajar
+        en equipo, cuidar los detalles visuales y resolver problemas de forma práctica en proyectos web.
+      </p>
+    </section>
+
+    <section class="bloque">
+      <h2>Educación</h2>
+      <div class="tarjeta-suave">
+        <strong>Nombre de tu carrera o nivel académico</strong>
+        <p>Nombre de tu escuela o universidad · <span class="detalle">Año inicio – Actualidad</span></p>
+      </div>
+    </section>
+
+    <section class="bloque">
+      <h2>Experiencia y Proyectos</h2>
+      <ul class="lista-limpia">
+        <li>
+          <strong>Repositorio Colaborativo JTE</strong> — Maquetación de currículum en HTML y CSS pastel,
+          control de versiones con ramas y commits en Git y GitHub.
+        </li>
+        <li>
+          <strong>Proyectos Académicos</strong> — Diseño de páginas web sencillas y trabajo colaborativo con compañeros.
+        </li>
+      </ul>
+    </section>
+
+    <section class="dos-columnas">
+      <div class="columna-pastel">
+        <h2>Habilidades</h2>
+        <div class="pildoras">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Git y GitHub</span>
+          <span>Trabajo en equipo</span>
+          <span>Organización</span>
+        </div>
+      </div>
+
+      <div class="columna-pastel">
+        <h2>Idiomas</h2>
+        <ul class="lista-limpia">
+          <li><strong>Español:</strong> Nativo</li>
+          
+          <li><strong>Inglés:</strong> Básico / Intermedio</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
