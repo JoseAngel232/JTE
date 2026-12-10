@@ -3,19 +3,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum Vitae - Edmundo</title>
+    <title>Curriculum Vitae - Edmundo Márquez</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            max-width: 800px;
+            margin: 32px auto;
+            padding: 40px 48px;
+            background: #f4f6f8;
+            color: #252525;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+        }
+
+        body::before {
+            content: "";
+            display: block;
+            height: 5px;
+            margin: -40px -48px 24px;
+            background: #355a73;
+        }
+
+        header {
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #bfc7cc;
+        }
+
+        h1 {
+            margin: 0;
+            color: #243a47;
+            font-size: 32px;
+        }
+
+        header > p {
+            margin: 4px 0 12px;
+            color: #355a73;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        header ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        header li {
+            display: inline;
+            margin-right: 18px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        section {
+            margin-top: 22px;
+        }
+
+        h2 {
+            margin: 0 0 10px;
+            color: #243a47;
+            font-size: 18px;
+            border-bottom: 1px solid #d4dade;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            margin: 0;
+            color: #355a73;
+            font-size: 16px;
+        }
+
+        p,
+        ul {
+            font-size: 15px;
+        }
+
+        article p,
+        section > p {
+            margin: 4px 0 8px;
+        }
+
+        ul {
+            margin-top: 6px;
+            padding-left: 22px;
+        }
+
+        article {
+            margin-bottom: 14px;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                margin: 0;
+                padding: 24px 20px;
+            }
+
+            body::before {
+                margin: -24px -20px 20px;
+            }
+
+            header li {
+                display: block;
+                margin-right: 0;
+            }
+        }
+
+        @media print {
+            body {
+                max-width: none;
+                margin: 0;
+                padding: 24px 32px;
+                background: #fff;
+            }
+
+            body::before {
+                margin: -24px -32px 20px;
+            }
+
+            @page {
+                size: A4;
+                margin: 12mm;
+            }
+        }
+    </style>
 </head>
 <body>
     <header>
-        <h1>Edmundo [Apellidos]</h1>
-        <p>[Profesión o puesto]</p>
+        <h1>Edmundo Márquez</h1>
+        <p>Desarrollo de Software</p>
 
         <ul>
-            <li>Correo: correo@ejemplo.com</li>
-            <li>Teléfono: +00 000 000 000</li>
-            <li>Ubicación: Ciudad, País</li>
-            <li>LinkedIn: linkedin.com/in/usuario</li>
+            <li>Correo: edmundomarqeuz@gmail.com</li>
+            <li>Teléfono: 8784764654</li>
+            <li>Ubicación: México</li>
         </ul>
     </header>
+
+    <main>
+        <section>
+            <h2>Perfil profesional</h2>
+            <p>
+                Profesional con varios años de experiencia en el desarrollo de código.
+                Me caracterizo por la responsabilidad, el aprendizaje continuo y la
+                capacidad para resolver problemas y trabajar en proyectos de software.
+            </p>
+        </section>
+
+        <section>
+            <h2>Experiencia profesional</h2>
+
+            <article>
+                <h3>Empleado</h3>
+                <p>Ender | Desde el 15/07/2025</p>
+                <ul>
+                    <li>Encargado de labores administrativas y manejo de papeleo.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Formación académica</h2>
+
+            <article>
+                <h3>Ingeniero de Software</h3>
+                <p>Licenciatura | UTXJ</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Desarrollo y escritura de código</li>
+                <li>Resolución de problemas</li>
+                <li>Trabajo administrativo y manejo de papeleo</li>
+                <li>GitHub</li>
+                <li>Visual Studio Code</li>
+                <li>IntelliJ IDEA</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Idiomas</h2>
+            <ul>
+                <li>Español: Nativo</li>
+                <li>Inglés: Nivel intermedio</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Proyectos destacados</h2>
+            <article>
+                <h3>Zorey</h3>
+                <p>
+                    Proyecto desarrollado en 2007. Herramientas utilizadas: GitHub,
+                    Visual Studio Code e IntelliJ IDEA.
+                </p>
+            </article>
+        </section>
+    </main>
 </body>
 </html>
